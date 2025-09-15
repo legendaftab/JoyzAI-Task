@@ -1,0 +1,9 @@
+<ul class="tree-root">
+  <ng-container *ngFor="let node of nodes; trackBy: trackByKey">
+    <li>
+      <span>{{ node.key }}</span>
+      <app-tree-view *ngIf="node.children" [nodes]="node.children"></app-tree-view>
+    </li>
+  </ng-container>
+</ul>
+
